@@ -44,6 +44,10 @@ In the project directory, open a terminal and run:
 
 Activate the python virtual environment in which we have all our project dependencies installed.
 
+**`pip install -r requirements.txt`**
+
+Install the Python dependencies listed in the "requirements.txt" file.
+
 **`python manage.py makemigrations`**
 
 To create a DB model.
