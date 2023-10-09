@@ -1,18 +1,9 @@
-SSSSSSSSSSSSSSS                                                                                                   RRRRRRRRRRRRRRRRR   PPPPPPPPPPPPPPPPP                  AAA               
- SS:::::::::::::::S                                                                                                  R::::::::::::::::R  P::::::::::::::::P                A:::A              
-S:::::SSSSSS::::::S                                                                                                  R::::::RRRRRR:::::R P::::::PPPPPP:::::P              A:::::A             
-S:::::S     SSSSSSS                                                                                                  RR:::::R     R:::::RPP:::::P     P:::::P            A:::::::A            
-S:::::S                ccccccccccccccccrrrrr   rrrrrrrrr       eeeeeeeeeeee        eeeeeeeeeeee    nnnn  nnnnnnnn      R::::R     R:::::R  P::::P     P:::::P           A:::::::::A           
-S:::::S              cc:::::::::::::::cr::::rrr:::::::::r    ee::::::::::::ee    ee::::::::::::ee  n:::nn::::::::nn    R::::R     R:::::R  P::::P     P:::::P          A:::::A:::::A          
- S::::SSSS          c:::::::::::::::::cr:::::::::::::::::r  e::::::eeeee:::::ee e::::::eeeee:::::een::::::::::::::nn   R::::RRRRRR:::::R   P::::PPPPPP:::::P          A:::::A A:::::A         
-  SS::::::SSSSS    c:::::::cccccc:::::crr::::::rrrrr::::::re::::::e     e:::::ee::::::e     e:::::enn:::::::::::::::n  R:::::::::::::RR    P:::::::::::::PP          A:::::A   A:::::A        
-    SSS::::::::SS  c::::::c     ccccccc r:::::r     r:::::re:::::::eeeee::::::ee:::::::eeeee::::::e  n:::::nnnn:::::n  R::::RRRRRR:::::R   P::::PPPPPPPPP           A:::::A     A:::::A       
-       SSSSSS::::S c:::::c              r:::::r     rrrrrrre:::::::::::::::::e e:::::::::::::::::e   n::::n    n::::n  R::::R     R:::::R  P::::P                  A:::::AAAAAAAAA:::::A      
-            S:::::Sc:::::c              r:::::r            e::::::eeeeeeeeeee  e::::::eeeeeeeeeee    n::::n    n::::n  R::::R     R:::::R  P::::P                 A:::::::::::::::::::::A     
-            S:::::Sc::::::c     ccccccc r:::::r            e:::::::e           e:::::::e             n::::n    n::::n  R::::R     R:::::R  P::::P                A:::::AAAAAAAAAAAAA:::::A    
-SSSSSSS     S:::::Sc:::::::cccccc:::::c r:::::r            e::::::::e          e::::::::e            n::::n    n::::nRR:::::R     R:::::RPP::::::PP             A:::::A             A:::::A   
-S::::::SSSSSS:::::S c:::::::::::::::::c r:::::r             e::::::::eeeeeeee   e::::::::eeeeeeee    n::::n    n::::nR::::::R     R:::::RP::::::::P            A:::::A               A:::::A  
-S:::::::::::::::SS   cc:::::::::::::::c r:::::r              ee:::::::::::::e    ee:::::::::::::e    n::::n    n::::nR::::::R     R:::::RP::::::::P           A:::::A                 A:::::A 
- SSSSSSSSSSSSSSS       cccccccccccccccc rrrrrrr                eeeeeeeeeeeeee      eeeeeeeeeeeeee    nnnnnn    nnnnnnRRRRRRRR     RRRRRRRPPPPPPPPPP          AAAAAAA                   AAAAAAA
+  #####                                           ######   ######      #    
+ #     #   ####   #####   ######  ######  #    #  #     #  #     #    # #   
+ #        #    #  #    #  #       #       ##   #  #     #  #     #   #   #  
+  #####   #       #    #  #####   #####   # #  #  ######   ######   #     # 
+       #  #       #####   #       #       #  # #  #   #    #        ####### 
+ #     #  #    #  #   #   #       #       #   ##  #    #   #        #     # 
+  #####    ####   #    #  ######  ######  #    #  #     #  #        #     #
 
-                         ~WELLCOME TO RIM WIKI~
+                    ~WELLCOME TO ScreenRPA WIKI~
