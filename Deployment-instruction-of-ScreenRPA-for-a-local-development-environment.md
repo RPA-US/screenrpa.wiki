@@ -1,7 +1,8 @@
 
+
 ## Create .env for Docker container
 
-Using the `.env.sample` file available as a template, set the values for the user, password and database you want to use with PostgreSQL for this project.
+Using the `.env.sample` file available as a template, set the values for the user, password and database you want to use with PostgreSQL for this project by creating a new `.env` file in the root directory of this project.
 
 ## Create docker container
 
