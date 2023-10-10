@@ -32,11 +32,11 @@ Finally, install the [Python extension ](https://marketplace.visualstudio.com/it
 ## Configuration DB
 Firstly, you need configure the Database for the project. To do this, create a new *.env* file in the folder *rim/core* with the following contents:
 ```
-DB_NAME=<database_name>   "Your POSTGRES_DB from your 'rootProject'/.env"
+DB_NAME=<database_name>  
 DB_HOST=db
 DB_PORT=5432
-DB_USER=<user> "Your POSTGRES_USER from your 'rootProject'/.env"
-DB_PASSWORD=<password> "Your POSTGRES_PASSWORD from your 'rootProject'/.env"
+DB_USER=<user> 
+DB_PASSWORD=<password> 
 DJANGO_SETTINGS_MODULE=core.settings
 METADATA_PATH=/screenrpa/resources/metadata
 API_VERSION=api/v1/
