@@ -113,62 +113,58 @@ In the case that the git repository has not been properly configured by default,
 **`git checkout -t origin/<branch_name>`**
 
 ## Run a test experiment
-We will run a test experiment to make sure everything was set up properly. To run an experiment you will need to copy the rim-resources folder into the the `/rim` folder in the container, and change the name to `resources`.
-
-Move the `.env` inside `rim-resources` to the `rim` directory inside the project and replace the placeholders with the user and password you chose for the database.
+We will run a test experiment to make sure everything was set up properly. To run an experiment you will need to copy the `rim-resources` folder into the the `/rim` directory in the container, and change the name from `rim-resources` to `resources`.
 
 Execute the commands of the project initialization section to run the project.
 
 Open Postman or any other software that lets you send requests via http.
 
-Create a POST request to http://127.0.0.1:8000/api/v1/analyzer/ and copy this json into the body of the request:
-```json
+Create a POST request to http://127.0.0.1:8000/case-study/api/ and copy this JSON into the body of the request:
+```
 {
-    "title": "Test Case Study",
-    "exp_foldername": "Basic_exp",
-    "phases_to_execute": {
-        "ui_elements_detection": {
-            "eyetracking_log_filename": "eyetracking_log.csv",
-            "add_words_columns": false,
-            "overwrite_info": true,
-            "algorithm": "legacy"
-        },
-        "ui_elements_classification": {
-            "model_weights": "resources/models/custom-v2.h5",
-            "model_properties": "resources/models/custom-v2-properties.json",
-            "overwrite_info": true,
-            "ui_elements_classification_classes": ["button",
-            "checkbox_checked",
-            "checkbox_unchecked",
-            "image",
-            "radio",
-            "scroll",
-            "seekbar",
-            "text",
-            "text_input",
-            "toggle_switch"],
-            "classifier": "uied"
-        },
-        "extract_training_dataset": {
-            "columns_to_ignore": ["Coor_X", "Coor_Y"]
-        }
-    },
+    "user": "1",
+    "title": "Eyetrack Real-life Screenshots",
+    "description": "Real-life Case Study (sizes: 25,50)",
+    "exp_foldername": "gaze4",
+    "decision_point_activity": "4_D",
+    "gui_class_success_regex": "CheckBox_4_D and ImageView_2_B",
+    "exp_folder_complete_path": "/rim/resources/gaze4",
+    "scenarios_to_study": ["gaze4"],
     "special_colnames": {
         "Case": "Case",
-        "Activity": "Activity",
-        "Screenshot": "Screenshot", 
-        "Variant": "Variant",
-        "Timestamp": "Timestamp",
-        "eyetracking_recording_timestamp": "Recording timestamp",
-        "eyetracking_gaze_point_x": "Gaze point X",
-        "eyetracking_gaze_point_y": "Gaze point Y"
+        "Activity": "ocel:activity",
+        "Screenshot": "ocel:screenshot:name", 
+        "Variant": "ocel:",
+        "Timestamp": "ocel:timestamp"
     },
-    "decision_point_activity": "B",
-    "exp_folder_complete_path": "/rim/resources/input/Basic_exp copy/",
-    "gui_class_success_regex": "CheckBox_B or ImageView_B or TextView_B",
-    "gui_quantity_difference": 1,
-    "scenarios_to_study": null,
-    "drop": null
+    "ui_elements_classification_image_shape": [64, 64, 3],
+    "ui_elements_classification_classes": [
+        "Button",
+        "Checkbox",
+        "CheckedTextView",
+        "EditText",
+        "ImageButton",
+        "ImageView",
+        "NumberPicker",
+        "RadioButton",
+        "RatingBar",
+        "SeekBar",
+        "Spinner",
+        "Switch",
+        "TextView",
+        "ToggleButton"],
+    "text_classname":"text",
+    "target_label":"Variant",
+    "scenarios_to_skip": null,
+    "phases_to_execute": {
+        "ui_elements_detection": {
+            "user": "1",
+            "add_words_columns": false,
+            "input_filename": "Recording_20230404_1459.mht",
+            "type": "rpa-us",
+            "skip": false
+        }
+    }
 }
 ```
 This request will take some time to execute, but if everything was done correctly, you will recieve the following message:
