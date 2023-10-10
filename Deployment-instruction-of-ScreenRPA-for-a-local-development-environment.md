@@ -12,7 +12,7 @@ Using the `.env.sample` file available as a template, set the values for the use
 ## Create docker container
 
 Open a terminal emulator, navigate to the root directory of the project and run **`docker-compose -f docker-compose-dev.yml up`** from  to create the container. 
-However, if you have a Nvidia GPU, we recommend you to run **`docker-compose -f docker-compose-nvidia.yml up`** for the sake of efficiency with test models. For this, it is necessary to install the [CUDA Toolkit 12.2' from the official Nvidia Developer website](https://developer.nvidia.com/cuda-downloads?target_os=Windows&target_arch=x86_64&target_version=10&target_type=exe_local).
+However, if you have a Nvidia GPU, we recommend you to run **`docker-compose -f docker-compose-nvidia.yml up`** for the sake of efficiency with test models and installed dependencies. For this, it is necessary to install the [CUDA Toolkit 12.2' from the official Nvidia Developer website](https://developer.nvidia.com/cuda-downloads?target_os=Windows&target_arch=x86_64&target_version=10&target_type=exe_local).
 Remember to have both the 'docker-compose-nvidia.yml' file and the 'dev.nvidia.DockerFile' in the project's root folder.
 
 This container will be composed of two images:
