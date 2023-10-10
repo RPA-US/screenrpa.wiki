@@ -56,6 +56,9 @@ EMAIL_HOST_USER=agosuirpa@gmail.com
 EMAIL_HOST_PASSWORD=tsbytcpnncmhshoj
 DISABLE_MULTITHREADING=False
 ```
+DB_NAME=<database_name>   "Your POSTGRES_DB from your .env located in the project's root directory."
+DB_USER=<user> "Your POSTGRES_USER from your.env located in the project's root directory."
+DB_PASSWORD=<password> "Your POSTGRES_PASSWORD from your located in the project's root directory."
 
 ## Project initialization
 
