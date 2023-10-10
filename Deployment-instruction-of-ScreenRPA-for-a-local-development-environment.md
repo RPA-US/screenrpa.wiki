@@ -25,30 +25,36 @@ To access the contents of the container, you can use Visual Studio Code or any o
 
 For Visual Studio Code, install the [Docker](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-docker) extension, navigate to its tab, and inside the container you just created you will see the diferent images that compose it. Right click on the rim image and select Attach to Visual Studio Code.
 
-Once a new window has popped up, wait until the container is fully loaded, then click on open directory and select `/rim` as the target.
+Once a new window has popped up, wait until the container is fully loaded, then click on open directory and select `/rim` as the target path.
 
-Finally, install the [Python](https://marketplace.visualstudio.com/items?itemName=ms-python.python) extension inside the container.
+Finally, install the [Python extension ](https://marketplace.visualstudio.com/items?itemName=ms-python.python) inside the container.
 
 ## Configuration DB
-Firstly, you need configure the Database for the project. To do this, create an *.env* file in the folder *rim* with the following contents:
+Firstly, you need configure the Database for the project. To do this, create a new *.env* file in the folder *rim/core* with the following contents:
 ```
-DB_NAME=<database_name>
+DB_NAME=<database_name>   "Your POSTGRES_DB from your 'rootProject'/.env"
 DB_HOST=db
 DB_PORT=5432
-DB_USER=<user>
-DB_PASSWORD=<password>
-DJANGO_SETTINGS_MODULE=rim.settings
-METADATA_PATH=/rim/resources/input/metadata
-API_VERSION=api/<version>/
+DB_USER=<user> "Your POSTGRES_USER from your 'rootProject'/.env"
+DB_PASSWORD=<password> "Your POSTGRES_PASSWORD from your 'rootProject'/.env"
+DJANGO_SETTINGS_MODULE=core.settings
+METADATA_PATH=/screenrpa/resources/metadata
+API_VERSION=api/v1/
 GUI_COMPONENTS_DETECTION_CROPPING_THRESHOLD=2
 GAZE_MINIMUM_TIME_STARING=10
 RESULTS_TIMES_FORMAT=seconds
 DECISION_TREE_TRAINING_FOLDERNAME=decision-tree
 GUI_QUANTITY_DIFFERENCE=1
 PLOT_DECISION_TREES=FALSE
-SCENARIO_NESTED_FOLDER=
-RESULTS_TIMES_FORMAT=formatted
-SEVERAL_ITERATIONS=10
+SCENARIO_NESTED_FOLDER=FALSE
+SEVERAL_ITERATIONS=2
+DEBUG=True
+FIXATION_DURATION_THRESHOLD=10
+FLATTENED_DATASET_NAME=flattened_dataset
+DECISION_TREE_TRAINING_ITERATIONS=10
+EMAIL_HOST_USER=agosuirpa@gmail.com
+EMAIL_HOST_PASSWORD=tsbytcpnncmhshoj
+DISABLE_MULTITHREADING=False
 ```
 
 ## Project initialization
