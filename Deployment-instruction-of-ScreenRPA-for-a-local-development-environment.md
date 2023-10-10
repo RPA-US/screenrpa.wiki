@@ -56,9 +56,7 @@ EMAIL_HOST_USER=agosuirpa@gmail.com
 EMAIL_HOST_PASSWORD=tsbytcpnncmhshoj
 DISABLE_MULTITHREADING=False
 ```
-DB_NAME=<database_name>   "Your POSTGRES_DB from your .env located in the project's root directory."
-DB_USER=<user> "Your POSTGRES_USER from your.env located in the project's root directory."
-DB_PASSWORD=<password> "Your POSTGRES_PASSWORD from your located in the project's root directory."
+DB_NAME, DB_USER, and DB_PASSWORD correspond to the parameters set in the .env file created in the project's root directory to create the Docker container.
 
 ## Project initialization
 
@@ -74,11 +72,14 @@ Install the Python dependencies listed in the "requirements.txt" file.
 
 **`python manage.py makemigrations`**
 
-To create a DB model.
+To create a DB model. To create all the DB models **`
+python manage.py makemigrations apps_chefboost apps_authentication apps_analyzer apps_behaviourmonitoring apps_featureextraction apps_processdiscovery apps_decisiondiscovery apps_reporting`**
 
 **`python manage.py migrate`**
 
 To insert initial data in DB.
+
+
 
 **`python manage.py runserver`**
 
