@@ -72,18 +72,23 @@ Install the Python dependencies listed in the "requirements.txt" file.
 
 **`python manage.py makemigrations`**
 
-To create a DB model. To create all the DB models **`
-python manage.py makemigrations apps_chefboost apps_authentication apps_analyzer apps_behaviourmonitoring apps_featureextraction apps_processdiscovery apps_decisiondiscovery apps_reporting`**
+To create a DB model. 
+
+**`python manage.py makemigrations apps_chefboost apps_authentication apps_analyzer apps_behaviourmonitoring apps_featureextraction apps_processdiscovery apps_decisiondiscovery apps_reporting`**
+
+To create all the DB models 
 
 **`python manage.py migrate`**
 
 To insert initial data in DB.
 
-
-
 **`python manage.py runserver`**
 
 Runs the app in the debug mode. If you want to init in deploy mode, change in the *rim/settings.py* file, the *DEBUG* mode attribute to False.
+
+**`python manage.py createsuperuser`**
+
+If you do not have db_populate.json in the `configuration/` folder, you can create a "super user" to access ScreenRPA webapp.
 
 **`redis-server`**
 
