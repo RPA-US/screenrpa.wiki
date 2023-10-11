@@ -8,3 +8,4 @@
 
                     ~WELLCOME TO ScreenRPA WIKI~
 
+image::https://i.ibb.co/NmL4W8J/Screen-RPA-Platform-Overview.png[ScreenRPA Platform Overview]
