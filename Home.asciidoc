@@ -14,3 +14,4 @@ One of ScreenRPA's notable features is its flexibility in deployment. Whether yo
 
 image::https://i.ibb.co/NmL4W8J/Screen-RPA-Platform-Overview.png[ScreenRPA Platform Overview]
 
+A user who authenticates in the ScreenRPA application can generate a case study, which is complemented by the following modules in order to generate or discover which processes, given the said case study, are suitable for automation.
