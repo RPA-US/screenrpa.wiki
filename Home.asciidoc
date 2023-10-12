@@ -16,6 +16,8 @@ One of ScreenRPA's notable features is its flexibility in deployment. Whether yo
 
 image::https://i.ibb.co/NmL4W8J/Screen-RPA-Platform-Overview.png[ScreenRPA Platform Overview]
 
+## Getting Started (With the theory)
+
 A user who authenticates in the ScreenRPA application can generate a case study, which is complemented by the following modules in order to generate or discover which processes, given the said case study, are suitable for automation.
 
 . Behaviour Monitoring: The user is monitored to extract all the raw features that need to be processed (keyboard keystrokes, mouse clicks, on-screen gaze).
@@ -25,4 +27,12 @@ A user who authenticates in the ScreenRPA application can generate a case study,
 . Process and Decision Discovery: Once the information has been processed, with ScreenRPA, we will not only obtain a discovery of processes that need to be automated but also the reasons behind the decisions for each process identified for automation.
 
 . Reporting: Finally, a PDD is presented that describes which processes should be automated by an RPA Bot.
+
+We recommend taking a look at the articles located in the following section, 'References,' to learn more about the context of ScreenRPA and what its implementation as a tool in the world of RPA entails
+
+## References
+
+
+
+
  
