@@ -32,12 +32,12 @@ We recommend taking a look at the articles located in the following section, 'Re
 
 ## References
 
-* [Towards an OpenSource Logger for the Analysis of RPA Projects, RPA Forum BPM 2020](https://link.springer.com/chapter/10.1007/978-3-030-58779-6_12)
-* [A tool-supported method to generate User Interfaces logs | HICSS 2023](https://ceur-ws.org/Vol-3469/paper-14.pdf)
-* [BPM Hub: An Open Collection of UI Logs | BPM 2023](https://idus.us.es/bitstream/handle/11441/143536/0533.pdf?sequence=1&isAllowed=y)
-* [What Are You Gazing At? An Approach to Use Eye-Tracking for Robotic Process Automation | RPA Forum – BPM 2023](https://link.springer.com/chapter/10.1007/978-3-031-43433-4_8#Sec7)
-* [A Method to Improve the Early Stages of the Robotic Process Automation Lifecycle | CAiSE 2019](https://link.springer.com/chapter/10.1007/978-3-030-21290-2_28)
-* [Analyzing Variable Human Actions for Robotic Process Automation | BPM 2022 ](https://link.springer.com/chapter/10.1007/978-3-031-16103-2_8)
+*  [Towards an OpenSource Logger for the Analysis of RPA Projects | RPA Forum BPM 2020](https://link.springer.com/chapter/10.1007/978-3-030-58779-6_12)
+*  [A tool-supported method to generate User Interfaces logs | HICSS 2023](https://ceur-ws.org/Vol-3469/paper-14.pdf)
+*  [BPM Hub: An Open Collection of UI Logs | BPM 2023](https://idus.us.es/bitstream/handle/11441/143536/0533.pdf?sequence=1&isAllowed=y)
+*  [What Are You Gazing At? An Approach to Use Eye-Tracking for Robotic Process Automation | RPA Forum – BPM 2023](https://link.springer.com/chapter/10.1007/978-3-031-43433-4_8#Sec7)
+*  [A Method to Improve the Early Stages of the Robotic Process Automation Lifecycle | CAiSE 2019](https://link.springer.com/chapter/10.1007/978-3-030-21290-2_28)
+*  [Analyzing Variable Human Actions for Robotic Process Automation | BPM 2022 ](https://link.springer.com/chapter/10.1007/978-3-031-16103-2_8)
 
 
 
