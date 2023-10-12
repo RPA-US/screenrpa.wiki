@@ -13,3 +13,4 @@ ScreenRPA is a Screen-based Task Mining Framework in the context of Robotic Proc
 One of ScreenRPA's notable features is its flexibility in deployment. Whether you prefer a local setup or containerization using Docker, ScreenRPA can be effortlessly configured to meet your specific needs. This adaptability allows users to choose the deployment method that best suits their environment and workflow.
 
 image::https://i.ibb.co/NmL4W8J/Screen-RPA-Platform-Overview.png[ScreenRPA Platform Overview]
+
