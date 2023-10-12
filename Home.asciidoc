@@ -8,9 +8,15 @@
 
                     ~WELLCOME TO ScreenRPA WIKI~
 
+----
 ScreenRPA is a Screen-based Task Mining Framework in the context of Robotic Process Automation (RPA), designed to discover processes that can be automated by a RPA Bot. By leveraging the power of Python, driven by the Django framework, and supported by Nginx, ScreenRPA enables businesses to streamline their operations and maximize efficiency. Additionally, the application utilizes a PostgreSQL database to store and manage data efficiently.
 
+----
+
+----
 One of ScreenRPA's notable features is its flexibility in deployment. Whether you prefer a local setup or containerization using Docker, ScreenRPA can be effortlessly configured to meet your specific needs. This adaptability allows users to choose the deployment method that best suits their environment and workflow.
+----
+
 
 image::https://i.ibb.co/NmL4W8J/Screen-RPA-Platform-Overview.png[ScreenRPA Platform Overview]
 
