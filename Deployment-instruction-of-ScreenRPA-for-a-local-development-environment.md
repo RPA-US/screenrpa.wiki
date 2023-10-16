@@ -53,7 +53,7 @@ FIXATION_DURATION_THRESHOLD=10
 FLATTENED_DATASET_NAME=flattened_dataset
 DECISION_TREE_TRAINING_ITERATIONS=10
 EMAIL_HOST_USER=agosuirpa@gmail.com
-EMAIL_HOST_PASSWORD=tsbytcpnncmhshoj
+EMAIL_HOST_PASSWORD=<email_host_password>
 DISABLE_MULTITHREADING=False
 ```
 DB_NAME, DB_USER, and DB_PASSWORD correspond to the parameters set in the .env file created in the project's root directory to create the Docker container.
