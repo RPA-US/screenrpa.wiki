@@ -1,3 +1,42 @@
+## Open the project
+
+To access the contents of the container, you can use Visual Studio Code or any other IDE with support for it.
+
+For Visual Studio Code, install the [Docker](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-docker) extension, navigate to its tab, and inside the container you just created you will see the diferent images that compose it. Right click on the rim image and select Attach to Visual Studio Code.
+
+Once a new window has popped up, wait until the container is fully loaded, then click on open directory and select `/screenrpa` as the target path.
+
+Finally, install the [Python extension ](https://marketplace.visualstudio.com/items?itemName=ms-python.python) inside the container.
+
+## Configuration DB
+Firstly, you need configure the Database for the project. To do this, create a new *.env* file in the folder *screenrpa/core* with the following contents:
+```
+DB_NAME=<database_name>  
+DB_HOST=db
+DB_PORT=5432
+DB_USER=<user> 
+DB_PASSWORD=<password> 
+DJANGO_SETTINGS_MODULE=core.settings
+METADATA_PATH=/screenrpa/resources/metadata
+API_VERSION=api/v1/
+GUI_COMPONENTS_DETECTION_CROPPING_THRESHOLD=2
+GAZE_MINIMUM_TIME_STARING=10
+RESULTS_TIMES_FORMAT=seconds
+DECISION_TREE_TRAINING_FOLDERNAME=decision-tree
+GUI_QUANTITY_DIFFERENCE=1
+PLOT_DECISION_TREES=FALSE
+SCENARIO_NESTED_FOLDER=FALSE
+SEVERAL_ITERATIONS=2
+DEBUG=True
+FIXATION_DURATION_THRESHOLD=10
+FLATTENED_DATASET_NAME=flattened_dataset
+DECISION_TREE_TRAINING_ITERATIONS=10
+EMAIL_HOST_USER=agosuirpa@gmail.com
+EMAIL_HOST_PASSWORD=<email_host_password>
+DISABLE_MULTITHREADING=False
+```
+DB_NAME, DB_USER, and DB_PASSWORD correspond to the parameters set in the .env file created in the project's root directory to create the Docker container.
+
 ## Project initialization
 
 In the project directory, open a terminal and run:
