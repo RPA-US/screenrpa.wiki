@@ -92,13 +92,13 @@ In the case that the git repository has not been properly configured by default,
 **`git checkout -t origin/<branch_name>`**
 
 ## Run a test experiment
-We will run a test experiment to make sure everything was set up properly. To run an experiment you will need to copy the `rim-resources` folder into the the `/rim` directory in the container, and change the name from `rim-resources` to `resources`.
+We will run a test experiment to make sure everything was set up properly. To run an experiment you will need to copy the `rim-resources` folder into the the `/screenrpa` directory in the container, and change the name from `rim-resources` to `resources`.
 
 Execute the commands of the project initialization section to run the project.
 
 Open Postman or any other software that lets you send requests via http.
 
-Create a POST request to http://127.0.0.1:8000/case-study/api/ and copy this JSON into the body of the request:
+Create a POST request to `http://127.0.0.1:8000/case-study/api/` and copy this JSON into the body of the request:
 ```
 {
     "user": "1",
@@ -107,7 +107,7 @@ Create a POST request to http://127.0.0.1:8000/case-study/api/ and copy this JSO
     "exp_foldername": "gaze4",
     "decision_point_activity": "4_D",
     "gui_class_success_regex": "CheckBox_4_D and ImageView_2_B",
-    "exp_folder_complete_path": "/rim/resources/gaze4",
+    "exp_folder_complete_path": "/screenrpa/resources/gaze4",
     "scenarios_to_study": ["gaze4"],
     "special_colnames": {
         "Case": "Case",
