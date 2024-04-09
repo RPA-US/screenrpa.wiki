@@ -7,7 +7,7 @@ For example, If you have installed CUDA Toolkit 12.2, you need to install CuDNN 
 * You should also verify that if it's installed, it must be included in the PATH. For example, `CUDA_PATH: C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v11.0`.
 * Add the path to the bin directory to the PATH: `C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v11.0\bin`.
 
-## Donwload Links
+## Download Links
 
 * [CUDA Toolkit 12.2' from the official Nvidia Developer website](https://developer.nvidia.com/cuda-downloads?target_os=Windows&target_arch=x86_64&target_version=10&target_type=exe_local)
 
