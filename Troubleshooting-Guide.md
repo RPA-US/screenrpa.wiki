@@ -1,0 +1,1 @@
+This implies a step-by-step process for identifying and solving problems. It's a hands-on approach, ideal for technical issues that users might encounter.
