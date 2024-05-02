@@ -2,7 +2,7 @@ If you want to add a new column to the `log.csv` and use it in a Case Study, fol
 
 - Go to `apps/analyzer/models.py`
 - Look for the `default_special_colnames` function and add a new key and value.
-```
+    ```
 {
   "Case": "ocel:eid",
   "Activity": "ocel:activity",
@@ -15,7 +15,7 @@ If you want to add a new column to the `log.csv` and use it in a Case Study, fol
   "CoorY": "ocel:click:coorY",
   "Header": "header"
 }
-```
+    ```
 - Create a new Case Study from the UI and you should see a new input appear on the "Configuration" section.
 
 ---
