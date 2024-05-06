@@ -49,7 +49,7 @@
 3. On templates:
 	1. Import the i18n module with `{% load i18n %}` at the top of the template
 	2. Surround all the text in the template with the adequate function. If the text has no variables, it can be surrounded with `{% trans "Text" %}`. If the text has variables or spans multiple lines, it must be surrounded with `{% blocktranslate %}Text{% endblocktranslate %}`. The second one can also be used without variables.
-4. Once all text both on code and templates has been properly marked, run the command `python manage.py makemessages`. This will create all locale folders and files needed.
+4. Once all text both on code and templates has been properly marked, run the command `python manage.py makemessages -a`. This will create all locale folders and files needed.
 5. Add all newly created locale folders to the `LOCALE_PATHS` variable of `settings.py`. Locale files for code literals will be generated within a `locale` folder inside the apps folder, while template literal translation files will be generated in a `locale` folder in the root of the project.
 6. On each locale folder, there will be a folder for each language, and inside a `django.po` file. This is the file that holds the translations of all literals.
 7. Translate all literals in the `django.po` files
