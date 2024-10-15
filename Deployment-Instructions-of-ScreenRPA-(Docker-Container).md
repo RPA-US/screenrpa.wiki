@@ -10,7 +10,7 @@ If desired, you can create an isolated installation of the project requirements 
 
 If you have a Nvidia GPU, we recommend you to run **`docker-compose -f docker-compose-nvidia.yml up`** for the sake of efficiency with test models and installed dependencies. For this, it is necessary to install the [CUDA Toolkit 12.2' from the official Nvidia Developer website](https://developer.nvidia.com/cuda-downloads?target_os=Windows&target_arch=x86_64&target_version=10&target_type=exe_local) (You can check your CUDA version pasting this command `nvcc --version` in your terminal). For more information about this, we recommend visiting [page "CUDA (NVIDIA) Installation"](https://github.com/RPA-US/screenrpa/wiki/CUDA-(NVIDIA)-Installation) of this wiki for more information.
 
-However, if you do not have an Nvidia GPU, try to open a terminal emulator, navigate to the root directory of the project and run **`docker-compose -f docker-compose-dev.yml up`** from  to create the container. 
+However, if you do not have an Nvidia GPU, try to open a terminal emulator, navigate to the root directory of the project and run **`docker-compose -f docker/docker-compose.yml up`** to create the container. 
 
 This container will be composed of two images:
 - screenrpa-screenrpa: Image with the project code and dependencies, mounted in /screenrpa
